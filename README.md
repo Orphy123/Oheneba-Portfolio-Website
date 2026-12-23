@@ -35,19 +35,19 @@ This isn't just another portfolio website—it's an **interactive 3D experience*
 <div align="center">
 
 ### Frontend Technologies
-![React](https://img.shields.io/badge/React-18.2.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![React](https://img.shields.io/badge/React-18.3.1-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-0.149.0-000000?style=for-the-badge&logo=three.js&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-4.1.0-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.3.3-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7.3.8-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4.19-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ### 3D & Animation
-![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-8.15.5-FF6B6B?style=for-the-badge)
-![React Three Drei](https://img.shields.io/badge/React_Three_Drei-9.88.5-4ECDC4?style=for-the-badge)
+![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-8.18.0-FF6B6B?style=for-the-badge)
+![React Three Drei](https://img.shields.io/badge/React_Three_Drei-9.97.6-4ECDC4?style=for-the-badge)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-9.1.7-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 
 ### Additional Libraries
-![EmailJS](https://img.shields.io/badge/EmailJS-3.11.0-FF6B6B?style=for-the-badge)
-![React Router](https://img.shields.io/badge/React_Router-6.17.0-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
+![EmailJS](https://img.shields.io/badge/EmailJS-3.12.1-FF6B6B?style=for-the-badge)
+![React Router](https://img.shields.io/badge/React_Router-7.18.8-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
 
 </div>
 
@@ -168,7 +168,7 @@ The portfolio is deployed on **Netlify** with automatic deployments from the mai
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Website-2ea44f?style=for-the-badge)](https://ohenebaportfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/oheneba-berko)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ohenebaberko-123/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Orphy123)
 [![Resume](https://img.shields.io/badge/📋_Resume-Download_PDF-red?style=for-the-badge)](https://drive.google.com/file/d/12FhPfz9vzcZTz3-Vxob8HuQRHz-DAv4h/view?usp=sharing)
 
