@@ -1,8 +1,9 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
+import "@fontsource-variable/host-grotesk/wght.css";
 
 import App from "./App";
-import "./index.css";
+import "./v2/site.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
