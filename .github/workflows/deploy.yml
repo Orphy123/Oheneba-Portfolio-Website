@@ -1,4 +1,7 @@
-name: Deploy Portfolio Website
+name: Build Check
+
+# Netlify deploys the site. This workflow only checks that it installs,
+# has no known high-severity vulnerabilities, and builds.
 
 on:
   push:
@@ -6,36 +9,30 @@ on:
   pull_request:
     branches: [ main ]
 
-# Add permissions block
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '18'
-          cache: 'npm'
+          node-version-file: .nvmrc
+          cache: npm
 
       - name: Install Dependencies
-        run: npm install
+        run: npm ci
+
+      - name: Audit
+        run: npm audit --audit-level=high
 
       - name: Build
         run: npm run build
-
-      - name: Deploy to GitHub Pages
-        uses: JamesIves/github-pages-deploy-action@v4
-        with:
-          folder: dist
-          branch: gh-pages 

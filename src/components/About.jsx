@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 // import profilePic from "/Users/ohenebaberko/Downloads/MyPortWeb/src/assets/minePic.jpeg";
 import profilePic from '../assets/minePic.jpeg'
-import { useSpring, animated as a } from 'react-spring';
+import { useSpring, animated as a } from '@react-spring/web';
 import Tilt from "react-parallax-tilt";
 import { motion } from "framer-motion";
 import { styles } from "../styles";
@@ -88,7 +88,7 @@ const About = () => {
                     className="w-100 h-100 mx-auto rounded-full sm:rounded-lg ring-4 ring-tertiary shadow-2xl hover:ring-2 hover:ring-white transition ease-in duration-200 sm:object-cover"
                     onMouseMove={({ clientX: x, clientY: y }) => set({ xys: calc(x, y) })}
                     onMouseLeave={() => set({ xys: [0, 0, 1] })}
-                    style={{ transform: props.xys.interpolate(trans) }}
+                    style={{ transform: props.xys.to(trans) }}
                 />
             </motion.div>
 
