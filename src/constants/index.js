@@ -25,7 +25,6 @@ import {
   threejs,
 
 } from "../assets";
-import {imat4} from "three/nodes";
 import triph from "../assets/triph.png";
 import ph1 from "../assets/ph1.jpeg";
 import mineS from "../assets/mineS.png";

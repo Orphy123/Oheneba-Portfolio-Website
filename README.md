@@ -125,7 +125,7 @@ This portfolio embodies **modern web development principles**:
 ## 🚀 Quick Start
 
 ### Prerequisites
-- Node.js (version 14 or higher)
+- Node.js 24 (22.12 or higher also works)
 - npm or yarn package manager
 
 ### Installation
